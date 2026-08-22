@@ -1,58 +1,59 @@
-# 📊 Sales Data Analysis Project
+# Sales Data Analysis
 
-This project focuses on analyzing sales data using Excel and Python to extract meaningful insights and support data-driven decisions.
+A simple sales data analysis project using Python, Pandas, and Matplotlib.
 
----
+## 📌 Project Overview
 
-## 🔧 Tools & Technologies Used
+This project analyzes a small sales dataset to understand product and category-wise sales performance.
 
-* Microsoft Excel
-* Python
-* Pandas
-* Matplotlib
+The analysis includes:
+- Calculating total sales
+- Finding the top-performing products
+- Comparing sales across categories
+- Visualizing sales using charts
 
----
+## 🛠️ Technologies Used
 
-## 📁 Project Files
+- Python
+- Pandas
+- Matplotlib
+- CSV
 
-* **sales.csv** → Dataset used for analysis
-* **p1.py** → Python notebook containing data analysis and visualization
+## 📊 Analysis Performed
 
----
+### 1. Total Sales
 
-## 📈 Key Insights
+Calculated total sales using:
 
-* Total Revenue: ₹397,400
-* Top 3 Products: Laptop, iPhone 13, Samsung TV
-* Best Performing Category: Electronics
-* Lowest Performing Category: Grocery
+`Price × Quantity`
 
----
+The dataset has total sales of **₹397,400**.
 
-## 📊 Features
+### 2. Top 3 Products
 
-* Data cleaning and preprocessing
-* Created Total Sales column
-* Performed category-wise analysis using groupby
-* Identified top-performing products
-* Visualized data using bar charts
+The top-performing products based on sales were:
 
----
+1. Laptop — ₹165,000
+2. iPhone 13 — ₹120,000
+3. Samsung TV — ₹45,000
 
-## 🚀 What I Learned
+### 3. Sales by Category
 
-* Basics of Data Analysis
-* Working with real datasets
-* Using Pandas for data manipulation
-* Creating visualizations with Matplotlib
-* Uploading projects to GitHub
+Sales were grouped by category to compare overall performance.
 
----
+Electronics generated the highest sales in the dataset.
 
-## 🙌 Conclusion
+### 4. Visualizations
 
-This project helped me understand how to analyze data and extract useful insights using both Excel and Python. It is my first step towards becoming a Data Analyst.
+Created charts to visualize:
+- Sales by category
+- Product-wise sales
 
----
+## 📁 Project Structure
 
-⭐ This is a beginner-friendly project as part of my Data Analytics learning journey.
+```text
+sales-data-analysis/
+│
+├── sales.csv
+├── p1.py
+└── README.md
